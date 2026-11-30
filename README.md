@@ -1,4 +1,4 @@
-2<img width="1024" height="1024" alt="1000866664" src="https://github.com/user-attachments/assets/00a5149d-c3cc-43f8-8cd9-67be8b9d9082" alt="Логотип." />
+<img width="1024" height="1024" alt="1000866664" src="https://github.com/user-attachments/assets/00a5149d-c3cc-43f8-8cd9-67be8b9d9082" alt="Логотип." />
 
 # 🔘 Melon Playground API
 ***API мелона*** *- для регистрации взаимодействия с серверами и прочем. через playmelonpg.com.
