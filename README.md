@@ -641,6 +641,50 @@
 ```
 *Показывает ваш аватар, а также одежду на нём.*
 
+<hr>
+
+**Ссылка:** (GET) 
+``https://pg.playmelonpg.com/api/avatar/by-user/{id}``
+
+**Ответ:**
+```json
+{
+      "id": "6ce99ce0-b356-4457-97ec-08e001a00d7a",
+      "userId": "c82503f7-ccb9-4d51-8015-017b26c6f671",
+      "living": {
+        "itemId": "96d47989-91df-43e4-b8ce-745a20c0ede0",
+        "name": "Pumpkin",
+         "description": "Pumpkin",
+        "url": "https://pgstatic.playmelonpg.com/content/files/e40b4d91-5b74-458c-85a9-0bb28fafcc21.melmod?token=MTc5NjA0OTk3OS54M0RxbGRKdk1JZzJFSTNEOWZyZndp",
+        "available": true
+      },
+      "cosmetics": [
+        {
+          "itemId": "51291ba5-286e-4bcc-96f1-a2470527aa6d",          "name": "Hard Hat",
+          "description": "Hard Hat",
+          "url": "https://pgstatic.playmelonpg.com/content/files/5a5e056e-ca7a-45c2-93ef-d841890f5465.melmod?token=MTc5NjA0OTk3OS5KemlKYVRLVzktLVJ5MEgtaTBJaEdQ",
+          "available": true
+        },
+        {
+          "itemId": "abbc9dc2-cb29-43f9-8717-0a499f42b571",   │       "name": "Construction Vest",
+          "description": "Construction Vest",
+          "url": "https://pgstatic.playmelonpg.com/content/files/9b388c30-a65d-4d6c-8e34-be1b720b1c31.melmod?token=MTc5NjA0OTk3OS5SRVl4eEw2ODZ2RE80T3VuaWZTRGdO",
+          "available": true
+        },
+        {
+          "itemId": "28925fb1-44b2-4823-bcb0-75923686fd9e",          "name": "Business Suit",
+          "description": "Business Suit",
+          "url": "https://pgstatic.playmelonpg.com/content/files/5ec304ce-8316-47f8-9158-8f85e7803f03.melmod?token=MTc5NjA0OTk3OS5lOTlJc1JIWHFXU3h3RThkUFdDR0lD",
+          "available": true
+        },
+        {
+          "itemId": "41e88dae-bffd-4823-9b6d-93b36c5a4518",          "name": "Pants",
+          "description": "Pants",
+   
+... (+4394 chars)
+```
+*Показывает какие-то моды.*
+
 # 🧱 Другое
 **Ссылка:** (GET)
 ``https://pg.playmelonpg.com/api/web-link/actual/actualNews``
