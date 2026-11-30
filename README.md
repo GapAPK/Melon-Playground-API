@@ -5,12 +5,12 @@
 Сами сервера склона находится на амозон, с под доменом pg, хоть есть и другие 2 типа API.
 Половину всех запросов на сервера через POST или GET, и заголовок для запросов после выхода в аккаунт лучше юзать такой:*
 
-``
+```json
 {
     "Authorization": "Bearer TOKEN",
     "Content-Type": "application/json"
 }
-``
+```
 
 <hr>
 
@@ -579,6 +579,67 @@
 **ID:** ``6dc7c4c8-e67d-4d84-9179-3ed69520283f`` *- Кактус.*
 
 **ID:** ``1b29bc6b-1217-4fec-891c-aab2a1f3a01c`` *- Скелет.*
+
+# 🫪 Аватар
+**Ссылка:** (GET)
+``https://pg.playmelonpg.com/api/avatar-item/body-part-config/actual``
+
+**Ответ:**
+```json
+{
+  "id": "cc3db51a-fd5a-426b-816c-a28ee16145bd",
+  "bodyParts": [
+    {
+      "moniker": "hats",
+      "name": "Hats",
+      "iconFileId": "null"
+    },
+    {
+      "moniker": "glasses",
+      "name": "Glasses",
+      "iconFileId": "null"
+    },
+    {
+      "moniker": "beards",
+      "name": "Beards",
+      "iconFileId": "null"
+    },
+    {
+      "moniker": "jackets",
+      "name": "Jackets",
+      "iconFileId": "null"
+    },
+    {
+      "moniker": "tshirts",
+      "name": "T-shirts",
+      "iconFileId": "null"
+    },
+    {
+      "moniker": "gloves",
+      "name": "Gloves",
+      "iconFileId": "null"
+    },
+    {
+      "moniker": "pants",
+      "name": "Pants",
+      "iconFileId": "null"
+    },
+    {
+      "moniker": "boots",
+      "name": "Boots",
+      "iconFileId": "null"
+    },
+    {
+      "moniker": "overall",
+      "name": "Overall",
+      "iconFileId": "null"
+    }
+  ],
+  "createdAt": 1790172347255,
+  "updatedAt": 1790172347255
+}
+```
+*Показывает ваш аватар, а также одежду на нём.*
 
 # 🧱 Другое
 **Ссылка:** (GET)
