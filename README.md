@@ -685,7 +685,54 @@
 ```
 *Показывает какие-то моды.*
 
-# 🧱 Другое
+# 🌎 Миры
+**Ссылка:** (GET)
+``https://pg.playmelonpg.com/api/world/{worldId}``
+
+**Ответ:**
+```json
+{
+  "worldId": "ad9a4066-c2e1-454e-9149-b0ff61a2bc81",
+  "clientWorldId": "0032a151-604f-4b35-8c7e-98ed10664b74",
+  "userId": "490bdf07-180b-48ee-a961-d51dfb5753dd",
+  "contentVersion": 2,
+  "contentHash": "baa5628e5646012514921f634c8e4883dab1891959e5b7795c98fcb455dd8358",
+  "publicationStatus": "publis…"
+}
+```
+*Показывает кто владец мира и прочию информацию.*
+
+<hr>
+
+**Сслыка:** (POST)
+``https://pg.playmelonpg.com/api/world/{worldId}/publication/publish``
+
+**Тело:**
+```json
+{"contentId": "cba5da79-a2d2-4969-a565-b532ccbd3243"}
+```
+
+*Ничего не делает.*
+
+<hr>
+
+**Ссылка:**
+``https://pg.playmelonpg.com/api/world/{worldId}/draft``
+
+**Тело:**
+```json
+{"contentHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"}
+```
+*Далет крафт мира.*
+
+<hr>
+
+**Ссылка:** (POST)
+``https://pg.playmelonpg.com/api/world/{worldId}/publication/moderate``
+
+*Штука для модерации варкшопа.*
+
+# 🧱 Другое 
 **Ссылка:** (GET)
 ``https://pg.playmelonpg.com/api/web-link/actual/actualNews``
 
