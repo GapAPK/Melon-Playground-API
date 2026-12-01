@@ -732,6 +732,13 @@
 
 *Штука для модерации варкшопа.*
 
+<hr>
+
+**Ссылка:** (GET)
+``https://pg.playmelonpg.com/api/content-management/creator/available-slots``
+
+*Показывает ваши слоты.*
+
 # 🧱 Другое 
 **Ссылка:** (GET)
 ``https://pg.playmelonpg.com/api/web-link/actual/actualNews``
