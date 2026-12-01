@@ -739,6 +739,28 @@
 
 *Показывает ваши слоты.*
 
+<hr>
+
+**Ссылка:** (POST)
+``https://pg.playmelonpg.com/api/content-management/creation/attach-world``
+
+**Тело:**
+```json
+{
+  "contentId": "...",
+  "worldId": "..."
+}
+```
+
+*?*
+
+<hr>
+
+**Ссылка:** (GET)
+``https://pg.playmelonpg.com/api/content-management/creator/me?limit=&offset=0``
+
+*Мои созданные работы.*
+
 # 🧱 Другое 
 **Ссылка:** (GET)
 ``https://pg.playmelonpg.com/api/web-link/actual/actualNews``
