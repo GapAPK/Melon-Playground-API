@@ -882,7 +882,7 @@
 <hr>
 
 **Ссылка:** (GET)
-``http://pg.playmelonpg.com/api/game-store/sku/all-list``
+``https://pg.playmelonpg.com/api/game-store/sku/all-list``
 
 **Ответ:**
 ```json
@@ -898,6 +898,38 @@
 ```
 
 *Показывает товары.*
+
+<hr>
+
+**Ссылка:** (POST)
+``https://pg.playmelonpg.com/api/app-section-status/list``
+
+**Тело:**
+```json
+{
+  "appVersion": "40.0",
+  "platformKind": "pc",
+  "sectionKind": "workshop"
+}
+```
+**Ответ:**
+```json
+[
+  {
+    "id": "f0fc1ba8-ff40-4195-860e-b9e876fc3290",
+    "platformKind": "all",
+    "sectionKind": "workshop",
+    "statusKind": "opened",
+    "userId": "prod-user",
+    "publicComment": "Maintance in progress",
+    "innerComment": "1",
+    "createdAt": 1762107023077,
+    "updatedAt": 1774370327251,
+    "isGlobal": true,
+    "appVersion": "global"
+  }
+]
+```
 
 <hr>
 
