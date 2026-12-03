@@ -423,6 +423,35 @@
 
 *Показывает ваши созданные работаты.*
 
+<hr>
+
+**Ссылыка:** (POST)
+``https://pg.playmelonpg.com/api/auth/refresh-token``
+
+**Тело:**
+```json
+{
+  "accessToken": "<jwt>",
+  "refreshToken": "<refreshToken>"
+}
+```
+
+**Ответ:**
+```json
+{
+  "jwt": "eyJhbGciOiJIUzI1NiIs...",
+  "jwtExpiredAt": 1797523875000,
+  "refreshToken": "<new_refresh>",
+  "tokenTtlSeconds": 1209600,
+  "userId": "...",
+  "userKind": "verifiedPlayer",
+  "userRole": "player",
+  "eventJwt": "..."
+}
+```
+
+*Показывает ваш API токен и др.*
+
 # 🌀 Настройка акаунта
 **Ссылка:** (POST)
 ``https://pg.playmelonpg.com/api/user/set-email``
