@@ -761,6 +761,43 @@
 
 *Мои созданные работы.*
 
+# 🏅 Ачивки 
+**Ссылка:** (GET)
+``https://pg.playmelonpg.com/api/achievement/library/apple-game-center/pending``
+
+**Ответ:**
+```json
+{
+  "items": [
+    {
+      "outboxId": "uuid",
+      "appleGameCenterId": "first_win",
+      "percentComplete": 100
+    }
+  ]
+}
+```
+*Показывает ваши достижения.*
+
+<hr>
+
+**Ссылка:** (GET)
+``https://pg.playmelonpg.com/api/achievement/library/apple-game-center/confirm``
+
+**Ответ:**
+```json
+{
+  "items": [
+    {
+      "outboxId": "uuid",
+      "appleGameCenterId": "first_win",
+      "percentComplete": 100
+    }
+  ]
+}
+```
+*Показывает ещё информацию*
+
 # 🧱 Другое 
 **Ссылка:** (GET)
 ``https://pg.playmelonpg.com/api/web-link/actual/actualNews``
