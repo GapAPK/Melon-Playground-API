@@ -713,7 +713,26 @@
 ... (+4394 chars)
 ```
 *Показывает какие-то моды.*
+**Ссылка:** (POST)
+``https://pg.playmelonpg.com/api/api/avatar-item/cosmetic/me``
 
+<hr>
+
+**Тело:**
+```json
+{
+  "limit": 10,
+  "offset": 0
+}
+```
+**Ответ:**
+```json
+{
+  "filterMeta": { "limit": 10, "offset": 0, "totalItems": 0 },
+  "objects": []
+}
+```
+*Показывает ваш аватар.*
 # 🌎 Миры
 **Ссылка:** (GET)
 ``https://pg.playmelonpg.com/api/world/{worldId}``
