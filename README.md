@@ -713,10 +713,11 @@
 ... (+4394 chars)
 ```
 *Показывает какие-то моды.*
-**Ссылка:** (POST)
-``https://pg.playmelonpg.com/api/api/avatar-item/cosmetic/me``
 
 <hr>
+
+**Ссылка:** (POST)
+``https://pg.playmelonpg.com/api/api/avatar-item/cosmetic/me``
 
 **Тело:**
 ```json
